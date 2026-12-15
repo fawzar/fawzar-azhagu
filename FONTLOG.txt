@@ -1,0 +1,10 @@
+Fawzar Azhagu — FONTLOG
+
+1.000 (2026-12-15)
+- First public release.
+- Ornamental Tamil Bold based on Noto Serif Tamil Bold and Noto Serif Bold
+  (SIL OFL 1.1).
+- Heavier verticals with fine horizontals, pointed top terminals, sweeping
+  tails, revised contours of த, ழ, அ, கு and a teardrop புள்ளி.
+- Full Tamil OpenType shaping kept; Latin, Greek and Cyrillic from Noto Serif.
+- Accents now sit correctly on the dotted circle and on extended Latin letters.
